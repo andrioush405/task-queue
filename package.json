@@ -1,0 +1,19 @@
+{
+  "name": "task-queue",
+  "version": "0.1.0",
+  "description": "A typed async task queue for Node: bounded concurrency, retries with backoff, dead-letter, backpressure, and graceful shutdown.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "tsx src/index.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
